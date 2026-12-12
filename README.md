@@ -36,24 +36,3 @@
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
 </p>
-
----
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DeSu0556&show_icons=true&theme=tokyonight&hide_border=true" alt="DeSu0556's GitHub stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeSu0556&theme=tokyonight&layout=compact&hide_border=true" alt="DeSu0556's top languages" height="150" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=DeSu0556&theme=tokyonight&hide_border=true" alt="DeSu0556's GitHub streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DeSu0556&theme=tokyo-night&hide_border=true" alt="DeSu0556's GitHub activity graph" />
-</div>
-
-<div align="center">
-  <a href="https://github.com/DeSu0556">
-    <img src="https://github-profile-trophy-fork-two.vercel.app/?username=DeSu0556&theme=onedark&no-frame=true&row=1&margin-w=20&no-bg=true" alt="DeSu0556's GitHub trophies" />
-  </a>
-</div>
